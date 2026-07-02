@@ -78,6 +78,12 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
 .album-title { font-family:'Bebas Neue',sans-serif; font-size:1.7rem; color:var(--t); line-height:1; }
 .album-date { font-size:11px; color:var(--tm); margin-top:5px; }
 .release-pill { background:rgba(224,90,26,0.18); border:1px solid rgba(224,90,26,0.5); border-radius:3px; padding:5px 13px; font-size:9px; letter-spacing:0.18em; color:var(--ob); text-transform:uppercase; font-family:'Space Grotesk',sans-serif; font-weight:700; white-space:nowrap; }
+.album-actions { display:flex; align-items:center; gap:12px; margin-top:1.3rem; flex-wrap:wrap; }
+.album-btn { display:inline-flex; align-items:center; gap:8px; background:var(--o); color:#fff; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; padding:11px 24px; border-radius:4px; text-decoration:none; transition:background 0.18s; white-space:nowrap; }
+.album-btn:hover { background:var(--ob); }
+.album-btn.ghost { background:transparent; color:var(--o); border:1px solid rgba(224,90,26,0.55); }
+.album-btn.ghost:hover { background:rgba(224,90,26,0.12); }
+.album-note { width:100%; font-size:10px; color:var(--ts); margin-top:2px; letter-spacing:0.05em; line-height:1.6; font-family:'Space Grotesk',sans-serif; }
 .tracks { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:1px; background:var(--br); border:1px solid var(--br); border-radius:8px; overflow:hidden; }
 .track { background:var(--bg2); padding:0.95rem 1.2rem; display:flex; align-items:center; gap:11px; text-decoration:none; transition:background 0.18s; }
 .track:hover { background:#1C1000; }
@@ -130,7 +136,7 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
     <div class="hero-meta">
       <div class="hero-badge"><div class="dot-pulse"></div>Brooklyn, NY</div>
       <div class="hero-badge">All Flights Delayed</div>
-      <div class="hero-badge">BLU2 · July 1, 2026</div>
+      <div class="hero-badge">BLU2 · Out Now</div>
     </div>
   </div>
 </div>
@@ -138,7 +144,7 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
 <div class="div-o"></div>
 
 <div class="sec">
-  <div class="sec-eye">Upcoming Release</div>
+  <div class="sec-eye">Out Now</div>
   <div class="sec-h" style="margin-bottom:1rem;">New Album</div>
   <div class="album">
     <div class="album-art"><div class="album-art-text">BLU<br>2</div></div>
@@ -146,8 +152,13 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
       <div class="album-eye">Full-Length Album</div>
       <div class="album-title">Better Left Unsaid 2</div>
       <div class="album-date">July 1, 2026 · All Flights Delayed</div>
+      <div class="album-actions">
+        <a class="album-btn" href="https://maliv.bandcamp.com/album/blu-2" target="_blank">Buy on Bandcamp ↗</a>
+        <a class="album-btn ghost" href="https://www.betterleftunsaid2.com" target="_blank">Explore &amp; Rate the Album ↗</a>
+        <div class="album-note">Ready to buy? Go straight to Bandcamp. Want the full rollout — tracklist, listening party &amp; rate-every-track — head to <strong>betterleftunsaid2.com</strong>.</div>
+      </div>
     </div>
-    <div class="release-pill">July 1</div>
+    <div class="release-pill">Out Now</div>
   </div>
 </div>
 <div class="div"></div>

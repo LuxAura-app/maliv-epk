@@ -74,7 +74,9 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
 .album-art { width:80px; height:80px; border-radius:6px; background:linear-gradient(135deg,#2a1000,#150800); border:1px solid rgba(224,90,26,0.55); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
 .album-art-text { font-family:'Bebas Neue',sans-serif; font-size:1rem; color:var(--o); text-align:center; line-height:1.1; }
 .album-info { flex:1; min-width:160px; }
+.album-head { display:flex; align-items:center; gap:11px; margin-bottom:5px; }
 .album-eye { font-size:9px; letter-spacing:0.2em; color:var(--o); text-transform:uppercase; font-family:'Space Grotesk',sans-serif; font-weight:600; margin-bottom:4px; }
+.album-head .album-eye { margin-bottom:0; }
 .album-title { font-family:'Bebas Neue',sans-serif; font-size:1.7rem; color:var(--t); line-height:1; }
 .album-date { font-size:11px; color:var(--tm); margin-top:5px; }
 .release-pill { background:rgba(224,90,26,0.18); border:1px solid rgba(224,90,26,0.5); border-radius:3px; padding:5px 13px; font-size:9px; letter-spacing:0.18em; color:var(--ob); text-transform:uppercase; font-family:'Space Grotesk',sans-serif; font-weight:700; white-space:nowrap; }
@@ -145,20 +147,22 @@ body { background:var(--bg); color:var(--t); font-family:'Inter',sans-serif; max
 
 <div class="sec">
   <div class="sec-eye">Out Now</div>
-  <div class="sec-h" style="margin-bottom:1rem;">New Album</div>
+  <div class="sec-h" style="margin-bottom:1rem;">New Mixtape</div>
   <div class="album">
     <div class="album-art"><div class="album-art-text">BLU<br>2</div></div>
     <div class="album-info">
-      <div class="album-eye">Full-Length Album</div>
+      <div class="album-head">
+        <div class="album-eye">Full-Length Mixtape</div>
+        <div class="release-pill">Out Now</div>
+      </div>
       <div class="album-title">Better Left Unsaid 2</div>
       <div class="album-date">July 1, 2026 · All Flights Delayed</div>
       <div class="album-actions">
         <a class="album-btn" href="https://maliv.bandcamp.com/album/blu-2" target="_blank">Buy on Bandcamp ↗</a>
-        <a class="album-btn ghost" href="https://www.betterleftunsaid2.com" target="_blank">Explore &amp; Rate the Album ↗</a>
+        <a class="album-btn ghost" href="https://www.betterleftunsaid2.com" target="_blank">Explore &amp; Rate the Mixtape ↗</a>
         <div class="album-note">Ready to buy? Go straight to Bandcamp. Want the full rollout — tracklist, listening party &amp; rate-every-track — head to <strong>betterleftunsaid2.com</strong>.</div>
       </div>
     </div>
-    <div class="release-pill">Out Now</div>
   </div>
 </div>
 <div class="div"></div>
